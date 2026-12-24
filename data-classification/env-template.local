@@ -1,7 +1,0 @@
-#rename `env-template.local` to `.env.local`
-#update the values of the variables
-
-NEXT_PUBLIC_BB_HOST=http://localhost:8080
-NEXT_PUBLIC_BB_SERVICE_ACCOUNT=api-sample@service.bytebase.com
-NEXT_PUBLIC_BB_SERVICE_KEY=bbs_xxxxxxxxxxxWUrDf
-
